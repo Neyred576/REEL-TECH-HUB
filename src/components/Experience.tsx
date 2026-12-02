@@ -29,7 +29,7 @@ const capabilities = [
     title: "Systems Integration & Managed IT Support",
     tagline: "High-Availability Infrastructure",
     description:
-      "Enterprise networking, structured cabling, cybersecurity auditing, and 24/7 technical systems integration that eliminate downtime and ensure zero business friction.",
+      "Enterprise networking, structured cabling, cybersecurity auditing, and proactive technical systems integration designed for high reliability and minimal operational disruption.",
   },
 ];
 

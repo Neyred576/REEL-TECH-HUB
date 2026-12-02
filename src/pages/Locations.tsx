@@ -72,7 +72,7 @@ const Locations = () => {
           </h1>
           <div className="mt-4 flex items-center gap-2 bg-black/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 text-xs text-white/80">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span>Live Inventory Synchronization</span>
+            <span>Curated Hardware Inventory</span>
           </div>
         </div>
       </div>
@@ -88,7 +88,7 @@ const Locations = () => {
               Commercial-Grade Hardware for African & Global Enterprises
             </h2>
             <p className="text-sm text-muted-foreground font-light max-w-xl mx-auto leading-relaxed">
-              Browse our verified stock of business laptops, workstations, mobile devices, and server infrastructure.
+              Browse our curated selection of portable power systems, executive laptops, computing systems, and smart office hardware.
               Contact our hardware procurement desk directly for quick ordering.
             </p>
           </div>

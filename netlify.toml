@@ -3,7 +3,26 @@
   publish = "dist"
 
 [[redirects]]
-  from = "/*"
+  from = "/shop"
   to = "/index.html"
   status = 200
 
+[[redirects]]
+  from = "/locations"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/cart"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

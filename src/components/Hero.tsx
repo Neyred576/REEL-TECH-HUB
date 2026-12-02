@@ -19,8 +19,8 @@ const slides = [
     image: heroTechStore,
     subtitle: "Enterprise Hardware & Computing",
     line1: "Commercial-Grade",
-    line2: "Laptops & Workstations",
-    desc: "Precision enterprise PCs and workstation computers tailored for high-performance corporate operations.",
+    line2: "Laptops & Accessories",
+    desc: "Precision enterprise laptops, portable power solutions, and tech accessories tailored for modern operations.",
     objectPosition: "center",
   },
   {
