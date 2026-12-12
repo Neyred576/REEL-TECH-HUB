@@ -164,7 +164,7 @@ export const ProductDetailModal = ({
         <div className="p-6 space-y-6 overflow-y-auto">
           {/* Product Image */}
           <div className="space-y-3">
-            <div className="relative w-full h-72 sm:h-96 rounded-2xl overflow-hidden flex items-center justify-center border border-border">
+            <div className="relative w-full max-w-md mx-auto aspect-square rounded-2xl overflow-hidden flex items-center justify-center border border-border">
               {selectedImage ? (
                 <>
                   {/* Blurred image backdrop — blends with the picture */}

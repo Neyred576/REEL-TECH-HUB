@@ -26,7 +26,7 @@ const Locations = () => {
 
   return (
     <section id="shop" className="py-24 lg:py-32 bg-background relative" ref={ref}>
-      <div className="container mx-auto px-6 lg:px-12">
+      <div className="w-full max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -49,8 +49,8 @@ const Locations = () => {
         {/* Live Products Grid */}
         {products.length > 0 && (
           <div className="mb-16">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-              {products.slice(0, 6).map((p, idx) => {
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 w-full mx-auto">
+              {products.slice(0, 10).map((p, idx) => {
                 const isSold = p.status.toUpperCase() === "SOLD";
                 const isComingSoon = p.status.toUpperCase() === "COMING SOON";
                 const waMessage = encodeURIComponent(
@@ -66,7 +66,7 @@ const Locations = () => {
                     onClick={() => setSelectedProduct(p)}
                     className="group rounded-2xl border border-border bg-card hover:border-primary/60 transition-all duration-300 hover:shadow-xl overflow-hidden flex flex-col cursor-pointer"
                   >
-                    <div className="relative w-full h-52 overflow-hidden flex items-center justify-center">
+                    <div className="relative w-full aspect-square overflow-hidden flex items-center justify-center">
                       {p.image ? (
                         <>
                           {/* Blurred image backdrop — blends with the picture */}
@@ -116,7 +116,7 @@ const Locations = () => {
                       )}
                     </div>
 
-                    <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                    <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
                       <div>
                         <h3 className="text-base font-medium text-foreground tracking-tight line-clamp-2 group-hover:text-primary transition-colors">
                           {p.name}
@@ -128,28 +128,28 @@ const Locations = () => {
                         )}
                       </div>
 
-                      <div className="pt-3 border-t border-border/60 flex items-center justify-between gap-3">
-                        <div className="text-base font-semibold text-foreground">
+                      <div className="pt-3 border-t border-border/60 flex flex-wrap items-center justify-between gap-2">
+                        <div className="text-sm font-semibold text-foreground whitespace-nowrap">
                           {formatPrice(p.price)}
                         </div>
 
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-1.5 shrink-0">
                           <button
                             type="button"
                             onClick={(e) => {
                               e.stopPropagation();
                               setSelectedProduct(p);
                             }}
-                            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-semibold bg-foreground/10 hover:bg-foreground hover:text-background text-foreground transition-all duration-200 border border-border/80 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary"
+                            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-semibold bg-foreground/10 hover:bg-foreground hover:text-background text-foreground transition-all duration-200 border border-border/80 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary whitespace-nowrap"
                           >
-                            <Eye className="w-3.5 h-3.5" />
+                            <Eye className="w-3 h-3 shrink-0" />
                             <span>View</span>
                           </button>
                           {!isSold && (
                             addedId === p.id ? (
-                              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500 text-black transition-all shadow-sm">
-                                <CheckCircle2 className="w-3.5 h-3.5" />
-                                <span>Added! ✓</span>
+                              <span className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-emerald-500 text-black transition-all shadow-sm whitespace-nowrap">
+                                <CheckCircle2 className="w-3 h-3 shrink-0" />
+                                <span>Added</span>
                               </span>
                             ) : (
                               <button
@@ -160,10 +160,10 @@ const Locations = () => {
                                   setAddedId(p.id);
                                   setTimeout(() => setAddedId(null), 1500);
                                 }}
-                                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-primary hover:bg-primary/90 text-black transition-all shadow-sm cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-primary hover:bg-primary/90 text-black transition-all shadow-sm cursor-pointer whitespace-nowrap"
                                 title="Add to Cart"
                               >
-                                <ShoppingCart className="w-3.5 h-3.5" />
+                                <ShoppingCart className="w-3 h-3 shrink-0" />
                                 <span>Cart</span>
                               </button>
                             )

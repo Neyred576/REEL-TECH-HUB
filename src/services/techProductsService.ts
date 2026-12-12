@@ -82,7 +82,7 @@ export const fetchTechProducts = async (): Promise<TechProduct[]> => {
         description: parseFirestoreValue(fields.description) || "",
         image: primaryImage,
         images: imagesList,
-        imageFit: parseFirestoreValue(fields.imageFit) || "cover",
+        imageFit: parseFirestoreValue(fields.imageFit) || "1-1",
         imageFitCss: resolveImageFitCss(parseFirestoreValue(fields.imageFit)),
         timestamp: parseFirestoreValue(fields.timestamp) || "",
       };

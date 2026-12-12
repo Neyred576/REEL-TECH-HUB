@@ -136,7 +136,7 @@ const Cart = () => {
                 Your cart is empty
               </h2>
               <p className="text-xs sm:text-sm text-muted-foreground font-light mb-8 leading-relaxed">
-                You haven't added any enterprise laptops, workstations, or tech accessories yet. Browse our verified hardware inventory to get started.
+                You haven't added any laptops, portable power units, or tech accessories yet. Browse our hardware inventory to get started.
               </p>
               <Button
                 asChild

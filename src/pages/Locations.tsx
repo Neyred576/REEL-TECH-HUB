@@ -72,13 +72,13 @@ const Locations = () => {
           </h1>
           <div className="mt-4 flex items-center gap-2 bg-black/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 text-xs text-white/80">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span>Live Inventory Synchronization</span>
+            <span>Curated Hardware Inventory</span>
           </div>
         </div>
       </div>
 
-      <main className="py-16 lg:py-24 px-6 lg:px-12">
-        <div className="container mx-auto">
+      <main className="py-16 lg:py-24 px-4 sm:px-6 lg:px-10">
+        <div className="w-full max-w-[1520px] mx-auto">
           {/* Section Header */}
           <div className="text-center mb-10">
             <span className="text-[11px] uppercase tracking-wider text-muted-foreground mb-3 block font-semibold">
@@ -88,7 +88,7 @@ const Locations = () => {
               Commercial-Grade Hardware for African & Global Enterprises
             </h2>
             <p className="text-sm text-muted-foreground font-light max-w-xl mx-auto leading-relaxed">
-              Browse our verified stock of business laptops, workstations, mobile devices, and server infrastructure.
+              Browse our curated selection of portable power systems, executive laptops, computing systems, and smart office hardware.
               Contact our hardware procurement desk directly for quick ordering.
             </p>
           </div>
@@ -121,13 +121,13 @@ const Locations = () => {
 
           {/* Products Loading State */}
           {loading && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-16">
-              {[1, 2, 3].map((i) => (
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 w-full mx-auto mb-16">
+              {[1, 2, 3, 4, 5].map((i) => (
                 <div
                   key={i}
                   className="rounded-2xl border border-border bg-card p-4 animate-pulse space-y-4"
                 >
-                  <div className="w-full h-52 bg-muted/60 rounded-xl" />
+                  <div className="w-full aspect-square bg-muted/60 rounded-xl" />
                   <div className="h-4 bg-muted/60 rounded w-1/3" />
                   <div className="h-5 bg-muted/80 rounded w-3/4" />
                   <div className="h-4 bg-muted/40 rounded w-1/2" />
@@ -138,7 +138,7 @@ const Locations = () => {
 
           {/* Products Grid */}
           {!loading && filteredProducts.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-16">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-5 w-full mx-auto mb-16">
               {filteredProducts.map((p, idx) => {
                 const isSold = p.status.toUpperCase() === "SOLD";
                 const isComingSoon = p.status.toUpperCase() === "COMING SOON";
@@ -156,8 +156,8 @@ const Locations = () => {
                     onClick={() => setSelectedProduct(p)}
                     className="group rounded-2xl border border-border bg-card hover:border-primary/60 transition-all duration-300 hover:shadow-xl overflow-hidden flex flex-col cursor-pointer"
                   >
-                    {/* Image Area */}
-                    <div className="relative w-full h-56 overflow-hidden flex items-center justify-center">
+                    {/* Image Area (1:1 Square for 3000x3000 px Posters & Products) */}
+                    <div className="relative w-full aspect-square overflow-hidden flex items-center justify-center">
                       {p.image ? (
                         <>
                           {/* Blurred image backdrop — blends with the picture */}
@@ -212,9 +212,9 @@ const Locations = () => {
                     </div>
 
                     {/* Content */}
-                    <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
+                    <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
                       <div>
-                        <h3 className="text-lg font-medium text-foreground tracking-tight line-clamp-2 mb-1.5 group-hover:text-primary transition-colors">
+                        <h3 className="text-base font-medium text-foreground tracking-tight line-clamp-2 mb-1 group-hover:text-primary transition-colors">
                           {p.name}
                         </h3>
 
@@ -231,35 +231,35 @@ const Locations = () => {
                       </div>
 
                       {/* Price & Action */}
-                      <div className="pt-3 border-t border-border/60 flex items-center justify-between gap-3">
-                        <div>
-                          <div className="text-base font-semibold text-foreground">
+                      <div className="pt-3 border-t border-border/60 flex flex-wrap items-center justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="text-sm font-semibold text-foreground whitespace-nowrap">
                             {formatPrice(p.price)}
                           </div>
                           {p.originalPrice && (
-                            <div className="text-[11px] text-muted-foreground line-through">
+                            <div className="text-[11px] text-muted-foreground line-through whitespace-nowrap">
                               {formatPrice(p.originalPrice)}
                             </div>
                           )}
                         </div>
 
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-1.5 shrink-0">
                           <button
                             type="button"
                             onClick={(e) => {
                               e.stopPropagation();
                               setSelectedProduct(p);
                             }}
-                            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-semibold bg-foreground/10 hover:bg-foreground hover:text-background text-foreground transition-all duration-200 border border-border/80 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary"
+                            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-semibold bg-foreground/10 hover:bg-foreground hover:text-background text-foreground transition-all duration-200 border border-border/80 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary whitespace-nowrap"
                           >
-                            <Eye className="w-3.5 h-3.5" />
+                            <Eye className="w-3 h-3 shrink-0" />
                             <span>View</span>
                           </button>
                           {!isSold && (
                             addedId === p.id ? (
-                              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500 text-black transition-all shadow-sm">
-                                <CheckCircle2 className="w-3.5 h-3.5" />
-                                <span>Added! ✓</span>
+                              <span className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-emerald-500 text-black transition-all shadow-sm whitespace-nowrap">
+                                <CheckCircle2 className="w-3 h-3 shrink-0" />
+                                <span>Added</span>
                               </span>
                             ) : (
                               <button
@@ -270,10 +270,10 @@ const Locations = () => {
                                   setAddedId(p.id);
                                   setTimeout(() => setAddedId(null), 1500);
                                 }}
-                                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-primary hover:bg-primary/90 text-black transition-all shadow-sm cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-primary hover:bg-primary/90 text-black transition-all shadow-sm cursor-pointer whitespace-nowrap"
                                 title="Add to Cart"
                               >
-                                <ShoppingCart className="w-3.5 h-3.5" />
+                                <ShoppingCart className="w-3 h-3 shrink-0" />
                                 <span>Cart</span>
                               </button>
                             )

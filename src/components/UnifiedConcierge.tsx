@@ -72,7 +72,7 @@ export function UnifiedConcierge() {
         </div>
         <div className="hidden sm:flex flex-col text-left leading-tight">
           <span className="text-[10px] font-bold tracking-widest text-[#D4AF37] uppercase">
-            24/7 VIP Concierge
+            Executive VIP Concierge
           </span>
           <span className="text-xs font-semibold text-white">Connect Division</span>
         </div>

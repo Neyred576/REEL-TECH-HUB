@@ -157,7 +157,7 @@ const Navigation = ({ variant = "default" }: NavigationProps) => {
               )
             )}
 
-            {/* News & Media Button */}
+            {/* Market Insights Button */}
             <a
               href="https://reelholding.com.ng/blog.html"
               className={`rounded-full smooth-hover text-[11px] uppercase tracking-wider font-medium backdrop-blur-md border border-[#D4AF37]/50 shadow-[0_4px_30px_rgba(212,175,55,0.15)] px-5 py-2 inline-flex items-center justify-center transition-all ${isDark || !isScrolled
@@ -165,7 +165,7 @@ const Navigation = ({ variant = "default" }: NavigationProps) => {
                 : "bg-foreground text-background hover:bg-[#D4AF37] hover:text-black border-transparent"
                 }`}
             >
-              News & Media
+              Market Insights
             </a>
 
             {/* Contact Us Action Button at Corner */}
@@ -279,7 +279,7 @@ const Navigation = ({ variant = "default" }: NavigationProps) => {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="w-full mt-4 rounded-full text-[11px] uppercase tracking-wider font-medium bg-[#D4AF37]/15 text-[#D4AF37] border border-[#D4AF37] py-3 text-center block"
               >
-                News & Media
+                Market Insights
               </a>
               <Button
                 variant="outline"
