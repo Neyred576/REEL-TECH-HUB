@@ -11,7 +11,8 @@ const divisions = [
 
 const quickLinks = [
   { label: "Tech Solutions", href: "/#solutions" },
-  { label: "Hardware Catalog", href: "/locations" },
+  { label: "Hardware Catalog", href: "/shop" },
+  { label: "Shopping Cart", href: "/cart" },
   { label: "Market Insights", href: "https://reelholding.com.ng/blog.html" },
   { label: "Contact REEL", href: "https://reelholding.com.ng/contact.html" },
 ];
@@ -26,27 +27,31 @@ const socials = [
 
 const Footer = () => {
   return (
-    <footer className="bg-black border-t border-amber-500/20 px-6 lg:px-12 pt-14 sm:pt-16 pb-14 font-['Outfit',sans-serif]">
+    <footer className="bg-black border-t border-amber-500/20 px-6 lg:px-12 pt-14 sm:pt-16 pb-20 lg:pb-14 font-['Outfit',sans-serif]">
       <div className="max-w-[1400px] mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 sm:pb-16 border-b border-neutral-900">
+        <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 sm:pb-16 border-b border-neutral-900">
           {/* Brand Info */}
-          <div className="sm:col-span-2 lg:col-span-5 flex flex-col items-start">
+          <div className="sm:col-span-3 lg:col-span-5 flex flex-col items-start">
             <div className="flex items-center gap-3 mb-5">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-amber-400/20 to-black p-1.5 border border-amber-400/40 flex items-center justify-center shrink-0">
+              <a
+                href="https://reelholding.com.ng/"
+                title="Royalty Executive Empire Main Website"
+                className="w-12 h-12 rounded-full bg-gradient-to-br from-amber-400/20 to-black p-1.5 border border-amber-400/40 flex items-center justify-center shrink-0 hover:border-amber-300 transition-colors"
+              >
                 <img
                   src={reelLogo}
                   alt="REEL Tech Hub"
                   className="w-full h-full object-contain filter drop-shadow-[0_0_8px_rgba(212,175,55,0.4)]"
                 />
-              </div>
-              <div>
-                <h3 className="font-['Bebas_Neue',sans-serif] tracking-[0.2em] text-xl text-white uppercase">
+              </a>
+              <a href="/" className="group">
+                <h3 className="font-['Bebas_Neue',sans-serif] tracking-[0.2em] text-xl text-white uppercase group-hover:text-amber-200 transition-colors">
                   REEL <span className="text-amber-400">Tech Hub</span>
                 </h3>
                 <p className="text-[10px] tracking-[0.25em] text-amber-200/60 uppercase font-light">
                   A Royalty Executive Empire Limited Division
                 </p>
-              </div>
+              </a>
             </div>
 
             <p className="font-['Outfit',sans-serif] text-neutral-400 text-sm leading-relaxed max-w-sm mb-6">
@@ -67,7 +72,7 @@ const Footer = () => {
             <div className="space-y-2 mt-5 text-xs text-neutral-400 font-['Outfit',sans-serif]">
               <p className="flex items-baseline gap-2 flex-wrap">
                 <span className="text-amber-400 font-semibold uppercase text-[10px] tracking-wider">Email:</span>
-                <a href="mailto:royaltyexecutiveempire@gmail.com" className="text-white hover:text-amber-400 transition-colors">
+                <a href="mailto:royaltyexecutiveempire@gmail.com" className="text-white hover:text-amber-400 transition-colors break-all sm:break-normal">
                   royaltyexecutiveempire@gmail.com
                 </a>
               </p>
@@ -158,6 +163,9 @@ const Footer = () => {
             </a>
             <a href="https://reelholding.com.ng/terms.html" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition-colors">
               Terms of Service
+            </a>
+            <a href="https://reelholding.com.ng/cookies.html" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition-colors">
+              Cookie Policy
             </a>
           </div>
         </div>
