@@ -86,8 +86,10 @@ const Footer = () => {
                 <span className="text-amber-400 font-semibold uppercase text-[10px] tracking-wider">CALL US (UAE):</span>
                 <a href="tel:+971561347581" className="text-white hover:text-amber-400 transition-colors">+971 561 347 581</a>
               </p>
-              <p className="text-[11px] text-neutral-400">
-                <strong className="text-neutral-300">Location:</strong> Plaza 30, Alatishe, Along Lekki&ndash;Epe Expressway, Ibeju-Lekki, Lagos &bull; <strong className="text-neutral-300">Branch:</strong> Electra Street, Abu Dhabi, UAE
+              <p className="text-[11px] text-neutral-400 leading-relaxed">
+                <strong className="text-neutral-300">Head Office:</strong> Plaza 30, Alatishe, Along Lekki&ndash;Epe Expressway, Ibeju-Lekki, Lagos
+                <br />
+                <strong className="text-neutral-300">Branch:</strong> Electra Street, Abu Dhabi, UAE
               </p>
             </div>
           </div>
